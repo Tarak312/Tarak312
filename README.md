@@ -7,7 +7,7 @@
 I’m currently focused on building strong programming fundamentals using Java, practicing Data Structures & Algorithms, and learning how to contribute meaningfully to open-source projects. I believe in consistency, clean code, and learning by doing.
 🔧 Tech Stack
 
-Languages: Java, C
+Languages: Java, C and Python
 
 Core CS: DSA, OOPs
 
