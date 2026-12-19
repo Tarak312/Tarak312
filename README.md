@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <b>B.Tech IT @ Manipal | Aspiring SDE | Java & Python | Backend & AI projects</b>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Open%20to-SDE%20Internships-2ea44f?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Based%20in-Bengaluru-blue?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=Tarak312&style=for-the-badge&color=orange" />
@@ -28,21 +32,11 @@ I'm a B.Tech Information Technology student at **Manipal Institute of Technology
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 | Project | Description | Language |
 |---|---|---|
-| [**apex-gateway**](https://github.com/Tarak312/apex-gateway) | Java-based API gateway project | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) |
 | [**vidhi-legal-ai**](https://github.com/Tarak312/vidhi-legal-ai) | Python-based legal AI project | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tarak312&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarak312&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
@@ -57,8 +51,8 @@ I'm a B.Tech Information Technology student at **Manipal Institute of Technology
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/gonuguntla-taraka-jayanth-152113380"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:tarakagonuguntla@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
